@@ -2,7 +2,7 @@ ARG PYTHON_VERSION
 ARG DOCKERHUB=dockerhub.tax.service.gov.uk
 
 FROM ${DOCKERHUB}/python:${PYTHON_VERSION}-alpine AS pipenv
-RUN apk add --no-cache shadow~=4.18.0-r1
+RUN apk add --no-cache shadow~=4.20.4-r0
 # UID of current user who runs the build
 ARG user_id
 # GID of current user who runs the build
